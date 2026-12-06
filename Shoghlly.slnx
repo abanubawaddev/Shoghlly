@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="src/Shoghlly.API/Shoghlly.API.csproj" />
+  <Project Path="src/Shoghlly.Application/Shoghlly.Application.csproj" />
+  <Project Path="src/Shoghlly.Domain/Shoghlly.Domain.csproj" />
+  <Project Path="src/Shoghlly.Infrastructure/Shoghlly.Infrastructure.csproj" />
 </Solution>
