@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Shoghlly.Application\Shoghlly.Application.csproj" />
+  </ItemGroup>
+
 </Project>
