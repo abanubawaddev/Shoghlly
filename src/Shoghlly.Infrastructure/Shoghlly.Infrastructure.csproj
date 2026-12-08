@@ -14,4 +14,10 @@
     <ProjectReference Include="..\Shoghlly.Application\Shoghlly.Application.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="ExternalServices\" />
+    <Folder Include="Repositories\" />
+    <Folder Include="Persistence\" />
+  </ItemGroup>
+
 </Project>
