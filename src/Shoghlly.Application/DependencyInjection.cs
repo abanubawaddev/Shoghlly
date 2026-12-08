@@ -1,7 +1,7 @@
 ﻿using FluentValidation;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace YourApp.Application;
+namespace Shoghlly.Application;
 
 public static partial class DependencyInjection
 {

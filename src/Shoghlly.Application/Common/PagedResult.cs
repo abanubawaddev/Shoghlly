@@ -1,4 +1,4 @@
-﻿namespace YourApp.Application.Common;
+﻿namespace Shoghlly.Application.Common;
 
 public class PagedResult<T>
 {

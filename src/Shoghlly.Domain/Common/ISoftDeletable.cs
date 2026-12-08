@@ -1,4 +1,4 @@
-﻿namespace YourApp.Domain.Common;
+﻿namespace Shoghlly.Domain.Common;
 
 
 public interface ISoftDeletable

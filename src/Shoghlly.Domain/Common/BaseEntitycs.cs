@@ -1,5 +1,5 @@
 ﻿
-namespace YourApp.Domain.Common;
+namespace Shoghlly.Domain.Common;
 
 public abstract class BaseEntity : ISoftDeletable
 {
