@@ -20,10 +20,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Controllers\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\Shoghlly.Application\Shoghlly.Application.csproj" />
     <ProjectReference Include="..\Shoghlly.Infrastructure\Shoghlly.Infrastructure.csproj" />
   </ItemGroup>
