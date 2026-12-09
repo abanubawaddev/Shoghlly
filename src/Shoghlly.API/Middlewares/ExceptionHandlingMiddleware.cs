@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
-using YourApp.Domain.Exceptions;
+using Shoghlly.Domain.Exceptions;
 
-namespace YourApp.API.Middlewares;
+namespace Shoghlly.API.Middlewares;
 
 public class ExceptionHandlingMiddleware(RequestDelegate next, ILogger<ExceptionHandlingMiddleware> logger)
 {

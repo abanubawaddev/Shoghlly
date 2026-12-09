@@ -1,4 +1,4 @@
-﻿namespace YourApp.Domain.Exceptions;
+﻿namespace Shoghlly.Domain.Exceptions;
 
 public class DomainException : Exception
 {

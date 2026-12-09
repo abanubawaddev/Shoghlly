@@ -1,10 +1,10 @@
 ﻿using System.Linq.Expressions;
 using Microsoft.EntityFrameworkCore;
-using YourApp.Application.Interfaces;
-using YourApp.Domain.Common;
-using YourApp.Infrastructure.Persistence;
+using Shoghlly.Application.Interfaces;
+using Shoghlly.Domain.Common;
+using Shoghlly.Infrastructure.Persistence;
 
-namespace YourApp.Infrastructure.Repositories;
+namespace Shoghlly.Infrastructure.Repositories;
 
 public class Repository<T>(AppDbContext context) : IRepository<T> where T : BaseEntity
 {
