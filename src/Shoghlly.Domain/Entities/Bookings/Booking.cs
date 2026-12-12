@@ -2,11 +2,10 @@ using Shoghlly.Domain.Common;
 using Shoghlly.Domain.Entities.Accounts;
 using Shoghlly.Domain.Entities.Catalog;
 using Shoghlly.Domain.Entities.Providers;
-using Shoghlly.Domain.Entities.Requests;
 using Shoghlly.Domain.Entities.Reviews;
 using Shoghlly.Domain.Enums;
 using Shoghlly.Domain.Exceptions;
-
+using Shoghlly.Domain.Entities.Requests;
 namespace Shoghlly.Domain.Entities.Bookings;
 
 public class Booking : BaseEntity

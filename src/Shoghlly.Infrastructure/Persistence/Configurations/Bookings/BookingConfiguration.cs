@@ -13,7 +13,7 @@ public class BookingConfiguration : IEntityTypeConfiguration<Booking>
         builder.Property(b => b.CommissionAmount).HasPrecision(12, 2);
         builder.Property(b => b.AddressText).IsRequired().HasMaxLength(300);
 
-        // One booking per offer.
+        
         builder.HasOne(b => b.Offer).WithOne().HasForeignKey<Booking>(b => b.OfferId).OnDelete(DeleteBehavior.Restrict);
         builder.HasOne(b => b.Customer).WithMany().HasForeignKey(b => b.CustomerId).OnDelete(DeleteBehavior.Restrict);
         builder.HasOne(b => b.Provider).WithMany().HasForeignKey(b => b.ProviderId).OnDelete(DeleteBehavior.Restrict);

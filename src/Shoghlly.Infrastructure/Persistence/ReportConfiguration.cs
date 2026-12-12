@@ -10,7 +10,6 @@ public class ReportConfiguration : IEntityTypeConfiguration<Report>
     {
         builder.Property(r => r.Reason).IsRequired().HasMaxLength(1000);
 
-        // A report targets a listing or a user, never both and never neither.
         builder.ToTable(t => t.HasCheckConstraint(
             "CK_Report_OneTarget",
             "([ListingId] IS NOT NULL AND [ReportedUserId] IS NULL) OR ([ListingId] IS NULL AND [ReportedUserId] IS NOT NULL)"));
