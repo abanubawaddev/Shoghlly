@@ -3,7 +3,7 @@ using Shoghlly.Application.Common;
 using Shoghlly.Application.DTOs.JobRequests;
 using Shoghlly.Application.Interfaces;
 using Shoghlly.Application.Services.Interfaces;
-using Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Requests;
 using Shoghlly.Domain.Enums;
 using Shoghlly.Domain.Exceptions;
 

@@ -1,5 +1,5 @@
 ﻿
-namespace Shoghlly.Domain.Entities;
+namespace Shoghlly.Domain.Entities.Requests;
 
 public class JobRequestGovernorate
 {

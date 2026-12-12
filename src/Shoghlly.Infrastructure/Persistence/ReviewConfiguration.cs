@@ -17,7 +17,7 @@ public class ReviewConfiguration : IEntityTypeConfiguration<Review>
         builder.HasOne(r => r.Reviewer).WithMany()
             .HasForeignKey(r => r.ReviewerId).OnDelete(DeleteBehavior.Restrict);
 
-        // One review per side of a booking.
+       
         builder.HasIndex(r => new { r.BookingId, r.Direction }).IsUnique().HasFilter("[IsDeleted] = 0");
     }
 }

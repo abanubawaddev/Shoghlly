@@ -3,7 +3,7 @@ using Shoghlly.Application.Common;
 using Shoghlly.Application.DTOs.Chat;
 using Shoghlly.Application.Interfaces;
 using Shoghlly.Application.Services.Interfaces;
-using Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Chat;
 using Shoghlly.Domain.Enums;
 using Shoghlly.Domain.Exceptions;
 

@@ -1,5 +1,5 @@
 ﻿
-using Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Chat;
 
 namespace Shoghlly.Application.Interfaces;
 

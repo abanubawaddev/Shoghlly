@@ -1,5 +1,5 @@
 ﻿using Shoghlly.Application.Common;
-using Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Requests;
 
 namespace Shoghlly.Application.Interfaces;
 

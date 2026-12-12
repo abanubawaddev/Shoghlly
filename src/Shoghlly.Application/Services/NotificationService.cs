@@ -46,8 +46,7 @@ public class NotificationService(
         page = Math.Max(1, page);
         pageSize = Math.Clamp(pageSize, 1, 50);
 
-        // IRepository has no paging, so this pages in memory. Add a paged query to a
-        // notification repository if the inbox grows large.
+    
         var mine = await notifications.ListAsync(n => n.UserId == userId && (!unreadOnly || n.ReadAt == null), ct);
         var ordered = mine.OrderByDescending(n => n.CreatedAt).ToList();
         var items = ordered.Skip((page - 1) * pageSize).Take(pageSize).Select(ToDto).ToList();
@@ -66,7 +65,7 @@ public class NotificationService(
         var userId = currentUser.GetRequiredUserId();
         var notification = await notifications.GetByIdAsync(id, ct);
 
-        // Someone else's notification looks the same as a missing one.
+        
         if (notification is null || notification.UserId != userId)
             throw new NotFoundException("Notification", id);
 

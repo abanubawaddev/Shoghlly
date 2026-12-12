@@ -1,7 +1,6 @@
 ﻿using Shoghlly.Domain.Common;
 using Shoghlly.Domain.Enums;
-
-namespace Shoghlly.Domain.Entities;
+namespace Shoghlly.Domain.Entities.Requests;
 
 public class JobRequest : BaseEntity
 {

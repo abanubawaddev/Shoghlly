@@ -1,8 +1,8 @@
 ﻿using Microsoft.VisualBasic;
 using Shoghlly.Domain.Common;
 using Shoghlly.Domain.Enums;
-
-namespace Shoghlly.Domain.Entities;
+ using Shoghlly.Domain.Entities.Chat;
+namespace Shoghlly.Domain.Entities.Requests;
 
 public class Offer : BaseEntity
 {

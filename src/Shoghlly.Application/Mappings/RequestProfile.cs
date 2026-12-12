@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
 using Shoghlly.Application.DTOs.JobRequests;
 using Shoghlly.Application.DTOs.Offers;
-using Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Requests;
 using Shoghlly.Domain.Enums;
 
 namespace Shoghlly.Application.Mappings;

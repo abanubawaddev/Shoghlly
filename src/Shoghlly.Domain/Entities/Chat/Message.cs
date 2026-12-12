@@ -1,7 +1,7 @@
 ﻿using Shoghlly.Domain.Common;
 using Shoghlly.Domain.Enums;
-
-namespace Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Requests;
+namespace Shoghlly.Domain.Entities.Chat;
 
 public class Message : BaseEntity
 {

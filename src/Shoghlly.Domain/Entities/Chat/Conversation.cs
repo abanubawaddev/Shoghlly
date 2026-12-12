@@ -1,6 +1,6 @@
 ﻿using Shoghlly.Domain.Common;
 
-namespace Shoghlly.Domain.Entities;
+namespace Shoghlly.Domain.Entities.Chat;
 
 public class Conversation : BaseEntity
 {

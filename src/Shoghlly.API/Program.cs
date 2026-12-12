@@ -10,7 +10,8 @@ builder.Services
     .AddApplication()
     .AddInfrastructure(builder.Configuration)
     .AddApiServices(builder.Configuration)
-    .AddJwtAuthentication(builder.Configuration);
+    .AddJwtAuthentication(builder.Configuration)
+    .AddCommunicationApi();
 
 var app = builder.Build();
 
@@ -25,5 +26,6 @@ app.UseCors(Shoghlly.API.Extensions.ServiceCollectionExtensions.CorsPolicyName);
 app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
+app.MapCommunication();
 
 app.Run();

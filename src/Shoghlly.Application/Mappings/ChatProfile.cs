@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
 using Shoghlly.Application.DTOs.Chat;
-using Shoghlly.Domain.Entities;
+using Shoghlly.Domain.Entities.Chat;
 
 namespace Shoghlly.Application.Mappings;
 
