@@ -10,6 +10,7 @@ public static partial class DependencyInjection
     static partial void AddBookings(IServiceCollection services)
     {
         services.AddScoped<IBookingService, BookingService>();
+        services.AddScoped<IBookingCreator, BookingCreator>();
         services.AddScoped<IReviewService, ReviewService>();
         services.AddScoped<IReportService, ReportService>();
         services.AddScoped<ICompareService, CompareService>();

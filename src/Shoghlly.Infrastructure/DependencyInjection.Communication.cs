@@ -13,5 +13,6 @@ public static partial class DependencyInjection
         services.AddScoped<IOfferRepository, OfferRepository>();
         services.AddScoped<IConversationRepository, ConversationRepository>();
         services.AddScoped<ISearchRepository, SearchRepository>();
+        services.AddScoped<IMarketplaceDirectory, MarketplaceDirectory>();
     }
 }

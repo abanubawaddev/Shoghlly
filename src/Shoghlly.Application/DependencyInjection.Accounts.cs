@@ -12,6 +12,6 @@ public static partial class DependencyInjection
         services.AddScoped<ILocationService, LocationService>();
         services.AddScoped<ICategoryService, CategoryService>();
         services.AddScoped<IProviderService, ProviderService>();
-        services.AddScoped<IListingService, ListingService>();
+        services.AddScoped<IListingService,  ListingService>();
     }
 }

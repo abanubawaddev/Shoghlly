@@ -13,7 +13,7 @@ public record SetAvailabilityRequest(bool IsAvailableNow);
 [Route("api/providers")]
 public class ProvidersController(IProviderService providerService) : ControllerBase
 {
-    >
+    
     [HttpGet("{id:int}")]
     [AllowAnonymous]
     public async Task<ActionResult<ProviderDto>> GetById(int id, CancellationToken ct)
