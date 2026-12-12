@@ -27,5 +27,6 @@ app.UseCors(Shoghlly.API.Extensions.ServiceCollectionExtensions.CorsPolicyName);
 app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
+app.MapCommunication();
 
 app.Run();
