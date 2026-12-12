@@ -30,5 +30,6 @@ public static partial class DependencyInjection
         services.AddScoped<ISeeder, RoleSeed>();
         services.AddScoped<ISeeder, LocationSeed>();
         services.AddScoped<ISeeder, CategorySeed>();
+        services.AddScoped<IPasswordHasher, PasswordHasher>();
     }
 }

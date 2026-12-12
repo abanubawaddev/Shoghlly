@@ -14,6 +14,7 @@ public class UserConfiguration : IEntityTypeConfiguration<User>
         builder.Property(u => u.Phone).HasMaxLength(20);
         builder.Property(u => u.PhotoUrl).HasMaxLength(500);
         builder.Property(u => u.PreferredLanguage).IsRequired().HasMaxLength(5).HasDefaultValue("ar");
+        builder.Property(u => u.PasswordHash).HasMaxLength(500);
 
         builder.HasIndex(u => u.Email).IsUnique();
     }

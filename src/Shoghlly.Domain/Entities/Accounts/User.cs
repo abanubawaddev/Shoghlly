@@ -15,6 +15,8 @@ public class User : BaseEntity
     public string PreferredLanguage { get; set; } = "ar";
     public bool IsActive { get; set; } = true;
 
+    public string? PasswordHash { get; set; }
+
     public ICollection<UserRole> UserRoles { get; set; } = new List<UserRole>();
     public ICollection<ExternalLogin> ExternalLogins { get; set; } = new List<ExternalLogin>();
 
